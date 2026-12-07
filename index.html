@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="EstateAssist real estate enquiry chatbot demo with property search and viewing requests.">
+<title>EstateAssist | Find a place to call home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">E</span> estate<span>assist</span></a><nav><a href="#homes">Properties</a><a href="#how">How it works</a><a class="nav-cta" href="#homes">Explore homes</a></nav></header>
+<main>
+<section class="hero">
+<div class="hero-copy"><p class="eyebrow">A smarter way to find your next home</p><h1>Find a place<br>to <em>belong.</em></h1><p class="hero-lede">Explore hand-picked homes across the UK. Have a question? Our virtual property assistant is ready to help.</p><div class="hero-actions"><a class="primary-btn" href="#homes">Explore properties <span>↗</span></a><button class="text-btn" id="openChatTop">Ask our assistant <span>↗</span></button></div><div class="trust-row"><span>⌂ Carefully selected homes</span><span>✦ Friendly property guidance</span></div></div>
+<div class="hero-art"><div class="art-tag"><span class="live-dot"></span> Your next chapter starts here</div><div class="house-illustration"><div class="sun"></div><div class="roof"></div><div class="house"><div class="window w1"></div><div class="window w2"></div><div class="door"></div></div><div class="bush b1"></div><div class="bush b2"></div></div><div class="floating-note"><span class="note-icon">⌂</span><div><strong>Homes worth discovering</strong><small>Manchester · Birmingham · Leeds</small></div></div></div>
+</section>
+<section class="stats"><div><strong>03</strong><span>UK city collections</span></div><div><strong>06</strong><span>Sample properties</span></div><div><strong>24/7</strong><span>Virtual assistance</span></div></section>
+<section class="properties-section" id="homes"><div class="section-heading"><div><p class="eyebrow">Discover your possibilities</p><h2>Featured properties</h2><p class="muted">A few places to spark your imagination.</p></div><span class="sample-label">DEMO LISTINGS</span></div>
+<div class="filters"><label>I'm looking to<select id="typeFilter"><option value="all">Buy or rent</option><option value="sale">Buy</option><option value="rent">Rent</option></select></label><label>Preferred city<select id="cityFilter"><option value="all">All locations</option><option>Manchester</option><option>Birmingham</option><option>Leeds</option></select></label><label>Maximum price<select id="budgetFilter"><option value="all">Any budget</option><option value="200000">£200,000</option><option value="300000">£300,000</option><option value="400000">£400,000</option><option value="1500">£1,500 / month</option><option value="2000">£2,000 / month</option></select></label><button class="filter-btn" id="resetFilters">Reset filters</button></div>
+<div class="property-grid" id="propertyGrid"></div><p class="no-results" id="noResults" hidden>No matching properties. Try changing your filters.</p></section>
+<section class="assistant-banner" id="how"><div><p class="eyebrow">A little help goes a long way</p><h2>Not sure where to start?</h2><p>Tell EstateAssist what you're looking for. It can help you explore locations, budgets and viewing options.</p><button class="primary-btn" id="openChatBanner">Chat with EstateAssist ↗</button></div><div class="banner-graphic"><span>“</span><p>Let's find a home<br>that feels right.</p><small>YOUR PROPERTY ASSISTANT</small></div></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">E</span> estate<span>assist</span></a><p>Independent property discovery, made simpler.</p><small>Portfolio demonstration only. All listings and viewing availability are fictional sample data.</small></footer>
+<button class="chat-launcher" id="chatLauncher" aria-label="Open property assistant"><span>✦</span><span class="launcher-label">Ask EstateAssist</span></button>
+<section class="chat-panel" id="chatPanel" aria-label="EstateAssist chat" aria-hidden="true"><div class="chat-header"><div class="assistant-avatar">E</div><div class="chat-title"><strong>EstateAssist</strong><small><span class="live-dot"></span> Property assistant · Demo</small></div><button class="close-chat" id="closeChat" aria-label="Close chat">×</button></div><div class="chat-notice">You're chatting with a scripted demo assistant. Listings and viewing requests are fictional.</div><div class="chat-messages" id="chatMessages"><div class="message bot"><div class="bubble">Hello! 👋 Welcome to EstateAssist. Are you looking to buy, rent, or just exploring? I can also help you find properties by city and budget.</div></div><div class="quick-prompts"><button data-prompt="Show me properties in Manchester">Manchester homes</button><button data-prompt="I'm looking to rent">I want to rent</button><button data-prompt="How do viewings work?">Book a viewing</button></div></div><form class="chat-form" id="chatForm"><input id="chatInput" autocomplete="off" placeholder="Ask about properties..." aria-label="Your message"><button type="submit" aria-label="Send message">➤</button></form><div class="chat-foot">EstateAssist demo · Please don't enter personal information</div></section>
+<script src="app.js"></script>
+</body></html>
